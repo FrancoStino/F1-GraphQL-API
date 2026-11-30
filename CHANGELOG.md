@@ -1,3 +1,12 @@
+## v1.7.35 (2026-11-30)
+
+### Database Update
+- Updated F1DB to `v2026.22.0`
+
+### Changes
+- chore(release): v1.7.35 (1393f1e)
+- docs: update CHANGELOG for v1.7.34 (07f8e93)
+
 ## v1.7.34 (2026-11-23)
 
 ### Database Update
