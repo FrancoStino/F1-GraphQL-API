@@ -45,7 +45,7 @@
   "dependencies": {
     "@apollo/server": "^5.5.2",
     "@as-integrations/express5": "^1.1.2",
-    "@gqloom/core": "^0.16.1",
+    "@gqloom/core": "^0.16.2",
     "@gqloom/prisma": "^0.16.0",
     "@graphql-yoga/render-graphiql": "^5.22.0",
     "@prisma/adapter-pg": "^7.10.1",

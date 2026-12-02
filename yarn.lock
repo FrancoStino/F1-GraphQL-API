@@ -345,10 +345,10 @@
   resolved "https://registry.yarnpkg.com/@fastify/busboy/-/busboy-3.2.2.tgz#c35ca0fac4b644f5f56a7e179360568a5d7c997e"
   integrity sha512-yXSS27qPExaXeuLvMRMXOLtpipzfQYNjG3FkunDWKGfMYjKuhFXko9CVzqxm8jcF+lmtS9Fd89QNdh9XDjnbNg==
 
-"@gqloom/core@^0.16.1":
-  version "0.16.1"
-  resolved "https://registry.yarnpkg.com/@gqloom/core/-/core-0.16.1.tgz#d0ce98d85b9eeb8831947fb7247e6533bdf65c46"
-  integrity sha512-B2WPYjXXr0LzMajQcJkbv307OaimW07YjSsn7SqTUvwQThTF5KPx9C4XvTq3osz5rb1W5cYshOhEEybK+5jNkA==
+"@gqloom/core@^0.16.2":
+  version "0.16.2"
+  resolved "https://registry.yarnpkg.com/@gqloom/core/-/core-0.16.2.tgz#e11972500cf125ea34623e49b7925ea3eb9141ec"
+  integrity sha512-evfy5+eFEsY92ZmDQhQKOKCaULmu4heoEJ11Tjj9QEA97OiknnbfkjkNJYn7JiRBgPLc+F/Go2n4bsRSklXXbw==
 
 "@gqloom/prisma@^0.16.0":
   version "0.16.0"
