@@ -46,7 +46,7 @@
     "@apollo/server": "^5.5.2",
     "@as-integrations/express5": "^1.1.2",
     "@gqloom/core": "^0.16.2",
-    "@gqloom/prisma": "^0.16.0",
+    "@gqloom/prisma": "^0.17.1",
     "@graphql-yoga/render-graphiql": "^5.22.0",
     "@prisma/adapter-pg": "^7.10.1",
     "@prisma/client": "^7.10.1",
